@@ -1,0 +1,6 @@
+*.o
+calculette
+interpreteur
+essai_ast
+test_lexeme
+main
