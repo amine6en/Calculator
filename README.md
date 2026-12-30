@@ -31,7 +31,3 @@ Les instructions peuvent être imbriquées.
 |------------|----------------|----------|
 | `(8+6)*3`  | `*(+(8,6),3)`  | `42`     |
 
-## Auteurs
-- Amine Benmoumen
-- Danny Assani
-- Adam Fayçal
