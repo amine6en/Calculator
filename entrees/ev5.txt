@@ -1,0 +1,7 @@
+ x := 6;
+    si x < 5 alors
+      ecrire(x);
+    sinon
+      ecrire(1);
+    fsi;
+  

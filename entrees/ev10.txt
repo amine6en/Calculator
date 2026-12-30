@@ -1,0 +1,4 @@
+ x := 0;
+    tantque x < 3 faire
+      ecrire (x);
+      x := x + 1;

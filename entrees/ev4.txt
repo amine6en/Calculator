@@ -1,0 +1,4 @@
+pour i allant de 1 vers 3
+      faire
+        ecrire (5);
+      fait
