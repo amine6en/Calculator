@@ -31,3 +31,6 @@ Les instructions peuvent être imbriquées.
 |------------|----------------|----------|
 | `(8+6)*3`  | `*(+(8,6),3)`  | `42`     |
 
+## Crédits
+Le module `lecture_caracteres` a été écrit par P. Habraken et L. Mounier.
+
